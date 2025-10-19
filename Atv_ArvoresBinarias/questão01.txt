@@ -1,0 +1,3 @@
+Qual é o último elemento do percurso pós-ordem?
+
+O ultimo elemento seguindo o percurso pós-ordem e "50".

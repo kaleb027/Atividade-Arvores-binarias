@@ -1,0 +1,3 @@
+Qual é a soma do primeiro e do último elemento do percurso em-ordem?
+
+A soma do primeiro e ultimo elemento é "120".
